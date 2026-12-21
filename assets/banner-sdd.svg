@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="SDD — Nico Quindt: Spec-Driven Development">
+  <defs>
+    <linearGradient id="sdd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f29"/>
+      <stop offset="55%" stop-color="#0f3443"/>
+      <stop offset="100%" stop-color="#1b262c"/>
+    </linearGradient>
+    <pattern id="sdd-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e4d5e" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#sdd-bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#sdd-grid)"/>
+  <rect x="44" y="48" width="1112" height="224" rx="12" fill="none" stroke="#2c7a8c" stroke-width="1.2" opacity="0.55"/>
+  <g transform="translate(88, 98)">
+    <rect x="0" y="0" width="96" height="28" rx="14" fill="#134e5e" stroke="#4ea8b8" stroke-width="1"/>
+    <text x="48" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#bce6ee" letter-spacing="1.5">SDD // MIT</text>
+    <text x="0" y="78" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#f0f9fb" letter-spacing="-0.5">SDD — Nico Quindt</text>
+    <text x="0" y="116" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" fill="#9fd0db">Spec-Driven Development para trabajar con agentes de IA con control, contratos y rigor.</text>
+    <text x="0" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6fb3c2">Especificar  ·  Planificar  ·  Implementar  ·  Verificar  ·  nicoquindt.com</text>
+  </g>
+</svg>

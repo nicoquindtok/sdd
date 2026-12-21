@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-label="Flujo de trabajo SDD">
+  <rect width="1100" height="220" rx="14" fill="#11191f"/>
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#7fc6d4" letter-spacing="1">FLUJO DE TRABAJO // SDD</text>
+
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="40" y="78" width="180" height="90" rx="10" fill="#162a34" stroke="#3c91a5" stroke-width="1.5"/>
+    <text x="130" y="114" font-size="15" font-weight="700" fill="#f0f9fb">1. Especificar</text>
+    <text x="130" y="140" font-size="12" fill="#9fc6d0">Alcance y contratos</text>
+
+    <rect x="250" y="78" width="180" height="90" rx="10" fill="#162a34" stroke="#3c91a5" stroke-width="1.5"/>
+    <text x="340" y="114" font-size="15" font-weight="700" fill="#f0f9fb">2. Planificar</text>
+    <text x="340" y="140" font-size="12" fill="#9fc6d0">Tareas verificables</text>
+
+    <rect x="460" y="78" width="180" height="90" rx="10" fill="#162a34" stroke="#3c91a5" stroke-width="1.5"/>
+    <text x="550" y="114" font-size="15" font-weight="700" fill="#f0f9fb">3. Implementar</text>
+    <text x="550" y="140" font-size="12" fill="#9fc6d0">Mínimo cambio seguro</text>
+
+    <rect x="670" y="78" width="180" height="90" rx="10" fill="#162a34" stroke="#3c91a5" stroke-width="1.5"/>
+    <text x="760" y="114" font-size="15" font-weight="700" fill="#f0f9fb">4. Verificar</text>
+    <text x="760" y="140" font-size="12" fill="#9fc6d0">Pruebas y git diff</text>
+
+    <rect x="880" y="78" width="180" height="90" rx="10" fill="#0f3443" stroke="#7fc6d4" stroke-width="1.8"/>
+    <text x="970" y="114" font-size="15" font-weight="700" fill="#ffffff">5. Publicar</text>
+    <text x="970" y="140" font-size="12" fill="#bce6ee">Con aprobación humana</text>
+  </g>
+
+  <path d="M220 123 H250 M430 123 H460 M640 123 H670 M850 123 H880" stroke="#7fc6d4" stroke-width="2" fill="none"/>
+</svg>

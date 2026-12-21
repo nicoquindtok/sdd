@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-label="Arquitectura documental de SDD">
+  <rect width="1100" height="320" rx="14" fill="#11191f"/>
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#7fc6d4" letter-spacing="1">ARQUITECTURA DE CONTEXTO // SDD</text>
+
+  <g transform="translate(40, 74)">
+    <rect width="230" height="190" rx="10" fill="#162a34" stroke="#2c7a8c" stroke-width="1.5"/>
+    <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#9ad8e5">1. REGLAS &amp; MÉTODO</text>
+    <text x="20" y="70" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">REGLAS.md</text>
+    <text x="20" y="96" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">METODOLOGIA.md</text>
+    <text x="20" y="122" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">GUIA_AGENTES.md</text>
+    <text x="20" y="162" font-family="system-ui, sans-serif" font-size="12" fill="#89aeb8">Límites y control humano</text>
+  </g>
+
+  <g transform="translate(305, 74)">
+    <rect width="230" height="190" rx="10" fill="#162a34" stroke="#2c7a8c" stroke-width="1.5"/>
+    <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#9ad8e5">2. ROADMAP (4 MD)</text>
+    <text x="20" y="70" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">Arquitectura.md</text>
+    <text x="20" y="96" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">Backlog ejecutable.md</text>
+    <text x="20" y="122" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">Estado.md</text>
+    <text x="20" y="148" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">Deudas y riesgos.md</text>
+  </g>
+
+  <g transform="translate(570, 74)">
+    <rect width="230" height="190" rx="10" fill="#162a34" stroke="#2c7a8c" stroke-width="1.5"/>
+    <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#9ad8e5">3. PROMPTS POR FASE</text>
+    <text x="20" y="70" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">01-especificar.md</text>
+    <text x="20" y="96" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">02-planificar.md</text>
+    <text x="20" y="122" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">03-implementar.md</text>
+    <text x="20" y="148" font-family="system-ui, sans-serif" font-size="14" fill="#e6f3f6">04-verificar.md</text>
+  </g>
+
+  <g transform="translate(835, 74)">
+    <rect width="225" height="190" rx="10" fill="#0f3443" stroke="#5bb0c0" stroke-width="1.8"/>
+    <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#bce6ee">4. AGENTE &amp; HUMANO</text>
+    <text x="20" y="74" font-family="system-ui, sans-serif" font-size="14" fill="#f0f9fb">Antigravity</text>
+    <text x="20" y="100" font-family="system-ui, sans-serif" font-size="14" fill="#f0f9fb">Codex</text>
+    <text x="20" y="126" font-family="system-ui, sans-serif" font-size="14" fill="#f0f9fb">Claude Code</text>
+    <text x="20" y="164" font-family="system-ui, sans-serif" font-size="12" fill="#9fd0db">Aprobación antes de push</text>
+  </g>
+
+  <path d="M270 169 H305 M535 169 H570 M800 169 H835" stroke="#5bb0c0" stroke-width="2" fill="none"/>
+</svg>
